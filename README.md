@@ -5,7 +5,7 @@
 <h1 align="center">Vintage Capacitor-Resistor-Transistor</h1>
 
 <p align="center">
-  <b>Radio Fixer: vintage capacitor, resistor &amp; transistor calculators, tolerances, and a parts inventory — for people who restore old radios.</b><br>
+  <b>Radio Fixer: vintage capacitor, resistor &amp; transistor calculators, tolerances, and a parts inventory — for anyone who repairs or restores vintage electronics.</b><br>
   Windows and Mac · Works offline · Your inventory stays on your computer
 </p>
 
