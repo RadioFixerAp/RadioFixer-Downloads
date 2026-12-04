@@ -2,10 +2,10 @@
   <img src="images/icon.png" width="140" alt="Radio Fixer icon">
 </p>
 
-<h1 align="center">Radio Fixer</h1>
+<h1 align="center">Vintage Capacitor-Resistor-Transistor</h1>
 
 <p align="center">
-  <b>Vintage capacitor &amp; resistor calculators, tolerances, and a parts inventory — for people who restore old radios.</b><br>
+  <b>Radio Fixer: vintage capacitor, resistor &amp; transistor calculators, tolerances, and a parts inventory — for people who restore old radios.</b><br>
   Windows and Mac · Works offline · Your inventory stays on your computer
 </p>
 
@@ -28,9 +28,12 @@
 
 - Capacitor Tolerance — minimum / maximum values in µF, nF and pF
 - Compatible Capacitor — find a modern film replacement for a vintage paper capacitor
-- Bumblebee (Sprague) color code, with tolerance and voltage
+- Bumblebee (Sprague) 5- and 6-band color codes, with tolerance and voltage
 - Micamold, and Molded Mica 3-, 4-, 5- and 6-dot color codes
 - Mullard "Tropical Fish" (C280) color code
+- **New:** European 5 Bands — polyester, tubular ceramic and disk capacitors: value, minimum / maximum and voltage
+- **New:** European 4 Bands — metalized polyester capacitors: value and voltage
+- **New:** European 563-Series 'Pin' — Philips pin capacitors: value, minimum / maximum
 - Ceramic capacitor codes (e.g. 104M, 472J, 4R7)
 
 **Resistor calculators**
@@ -38,6 +41,10 @@
 - New 4-band and 5-band color codes
 - Classic brown resistors
 - Dogbone (body–end–dot) resistors
+
+**Transistor lookup**
+
+- **New:** Transistor Lookup & Replacements — enter a transistor number to see its details and modern replacements, with an interactive picture of the transistor
 
 **Parts inventory** — keep track of your vacuum tubes, capacitors, resistors and other parts: search, sort, edit, reports, Excel/CSV import and export, and backup / restore.
 
